@@ -58,7 +58,7 @@ Most Google MCP connectors are built for one service at a time, require external
 ### Step 2 — Authenticate
 
 ```bash
-npx google-suite-mcp --auth
+npx github:goyalsandeep2k/google-suite-mcp --auth
 ```
 
 Opens a browser window. Sign in with your Google account, approve permissions. Token is saved to `~/.google-suite-mcp/token.json` and auto-refreshes — you only do this once.
@@ -66,7 +66,7 @@ Opens a browser window. Sign in with your Google account, approve permissions. T
 ### Step 3 — Add to Claude Code
 
 ```bash
-claude mcp add google-suite -- npx google-suite-mcp
+claude mcp add google-suite -- npx github:goyalsandeep2k/google-suite-mcp
 ```
 
 Or manually add to `~/.claude/.mcp.json`:
@@ -77,7 +77,7 @@ Or manually add to `~/.claude/.mcp.json`:
     "google-suite-mcp": {
       "type": "stdio",
       "command": "npx",
-      "args": ["google-suite-mcp"],
+      "args": ["github:goyalsandeep2k/google-suite-mcp"],
       "env": {
         "GOOGLE_CLIENT_ID": "your-client-id",
         "GOOGLE_CLIENT_SECRET": "your-client-secret"
